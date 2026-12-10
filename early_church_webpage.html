@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Early Church History</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f4f4f4;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 20px;
+      background-color: white;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #3498db;
+      color: white;
+    }
+    .chart-container {
+      width: 60%;
+      margin: auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .resources {
+      margin-top: 30px;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Early Church History</h1>
+  <p>The Early Church refers to the Christian community from the time of Jesus Christ through the first few centuries AD. It includes the Apostolic Age, the development of doctrine, formation of the New Testament canon, and the spread of Christianity throughout the Roman Empire.</p>
+
+  <h2>Key Periods</h2>
+  <table>
+    <tr>
+      <th>Period</th>
+      <th>Years</th>
+      <th>Major Events</th>
+    </tr>
+    <tr>
+      <td>Apostolic Age</td>
+      <td>30–100 AD</td>
+      <td>Ministry of Apostles, spread of Christianity</td>
+    </tr>
+    <tr>
+      <td>Ante-Nicene Period</td>
+      <td>100–325 AD</td>
+      <td>Persecutions, early Church Fathers, heresies</td>
+    </tr>
+    <tr>
+      <td>Nicene and Post-Nicene Period</td>
+      <td>325–500 AD</td>
+      <td>Council of Nicaea, theological debates, canon formation</td>
+    </tr>
+  </table>
+
+  <h2>Church Growth Over Time</h2>
+  <div class="chart-container">
+    <canvas id="growthChart"></canvas>
+  </div>
+  <script>
+    const ctx = document.getElementById('growthChart');
+    new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: ['30 AD', '100 AD', '200 AD', '300 AD', '400 AD'],
+        datasets: [{
+          label: 'Estimated Number of Christians (in millions)',
+          data: [0.001, 0.5, 2, 6, 10],
+          borderColor: 'rgba(75, 192, 192, 1)',
+          backgroundColor: 'rgba(75, 192, 192, 0.2)',
+          tension: 0.3
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: {
+            beginAtZero: true
+          }
+        }
+      }
+    });
+  </script>
+
+  <div class="resources">
+    <h2>Resources</h2>
+    <ul>
+      <li><a href="https://earlychurchhistory.org" target="_blank">Early Church History</a></li>
+      <li><a href="https://www.christianity.com/church/church-history/" target="_blank">Christianity.com - Church History</a></li>
+      <li><a href="https://www.britannica.com/topic/Early-Church" target="_blank">Britannica - Early Church</a></li>
+    </ul>
+  </div>
+</body>
+</html>

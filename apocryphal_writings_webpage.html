@@ -1,25 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apocryphal Writings</title>
-    <style>
-        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; color: #333; }
-        h1, h2 { color: #003366; }
-        table { width: 100%; border-collapse: collapse; margin-top: 20px; background-color: #fff; }
-        th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
-        th { background-color: #ddd; }
-        .resources ul { list-style: square; margin-left: 20px; }
-        .chart-placeholder { height: 300px; background-color: #eee; display: flex; align-items: center; justify-content: center; margin-top: 20px; }
-    </style>
-</head>
-<body>
-    <h1>Apocryphal Writings</h1>
-    <p>The Apocryphal or Deuterocanonical books refer to a set of ancient texts included in some versions of the Old Testament but not in the Hebrew Bible. These books provide historical, moral, and theological insights valued in many Christian traditions.</p>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An overview of Apocryphal and Deuterocanonical writings, their themes, dates, traditions, and useful resources.">
+  <title>Apocryphal Writings</title>
 
-    <h2>List of Key Apocryphal Books</h2>
-    <ul>
+  <style>
+    :root {
+      --navy: #003366;
+      --blue: #1b5c94;
+      --background: #f4f6f8;
+      --surface: #ffffff;
+      --border: #ccd4dc;
+      --text: #28323c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--background);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(960px, calc(100% - 32px));
+      margin: 32px auto;
+    }
+
+    h1,
+    h2 {
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin-bottom: 12px;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+    }
+
+    h2 {
+      margin-top: 36px;
+    }
+
+    a {
+      color: var(--blue);
+    }
+
+    a:focus-visible {
+      outline: 3px solid #f0b429;
+      outline-offset: 3px;
+    }
+
+    .book-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px 24px;
+    }
+
+    .summary {
+      padding: 20px;
+      border-left: 4px solid var(--navy);
+      background: var(--surface);
+    }
+
+    .summary ul {
+      margin-bottom: 0;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      margin-top: 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    caption {
+      padding: 12px;
+      color: var(--navy);
+      font-weight: 700;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 12px;
+      border: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #e7edf3;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f8fafb;
+    }
+
+    .chart {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .chart-card {
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      text-align: center;
+    }
+
+    .chart-card strong {
+      display: block;
+      color: var(--navy);
+      font-size: 1.4rem;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: #596773;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        width: min(100% - 24px, 960px);
+        margin-top: 20px;
+      }
+
+      .chart {
+        grid-template-columns: 1fr;
+      }
+
+      th,
+      td {
+        min-width: 140px;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html {
+        scroll-behavior: smooth;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Apocryphal Writings</h1>
+      <p>
+        “Apocrypha” and “Deuterocanon” describe collections of ancient Jewish
+        writings that are recognized differently across Christian traditions.
+        Some are included in the canon of certain churches, while others are
+        treated as apocryphal or separated into a distinct section.
+      </p>
+    </header>
+
+    <section aria-labelledby="book-list-heading">
+      <h2 id="book-list-heading">Key Apocryphal and Deuterocanonical Books</h2>
+      <ul class="book-list">
         <li>1 Esdras</li>
         <li>2 Esdras</li>
         <li>Tobit</li>
@@ -33,65 +190,112 @@
         <li>Bel and the Dragon</li>
         <li>1 Maccabees</li>
         <li>2 Maccabees</li>
-    </ul>
+      </ul>
+    </section>
 
-    <h2>Apocryphal Books Overview</h2>
-    <table>
-        <thead>
-            <tr>
-                <th>Book</th>
-                <th>Chapters</th>
-                <th>Approximate Date</th>
-                <th>Major Themes</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Tobit</td>
-                <td>14</td>
-                <td>200–100 BCE</td>
-                <td>Faithfulness, divine providence</td>
-            </tr>
-            <tr>
-                <td>Wisdom of Solomon</td>
-                <td>19</td>
-                <td>50–30 BCE</td>
-                <td>Wisdom, immortality, righteousness</td>
-            </tr>
-            <tr>
-                <td>1 Maccabees</td>
-                <td>16</td>
-                <td>100 BCE</td>
-                <td>Jewish revolt, religious freedom</td>
-            </tr>
-            <tr>
-                <td>2 Maccabees</td>
-                <td>15</td>
-                <td>124 BCE</td>
-                <td>Martyrdom, resurrection, temple purity</td>
-            </tr>
-        </tbody>
-    </table>
+    <section aria-labelledby="overview-heading">
+      <h2 id="overview-heading">Apocryphal Books Overview</h2>
 
-    <h2>Statistical Summary</h2>
-    <ul>
-        <li>Total Apocryphal Books: 14–16 (varies by tradition)</li>
-        <li>Combined Chapters: ~180+</li>
-        <li>Languages: Originally written in Hebrew, Aramaic, or Greek</li>
-        <li>Traditions: Included in Catholic, Orthodox, and some Anglican Bibles</li>
-    </ul>
+      <div class="table-wrapper">
+        <table>
+          <caption>Selected books, chapter counts, estimated dates, and themes</caption>
+          <thead>
+            <tr>
+              <th scope="col">Book</th>
+              <th scope="col">Chapters</th>
+              <th scope="col">Approximate Date</th>
+              <th scope="col">Major Themes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tobit</td>
+              <td>14</td>
+              <td>Third to second century BCE</td>
+              <td>Faithfulness, divine providence</td>
+            </tr>
+            <tr>
+              <td>Wisdom of Solomon</td>
+              <td>19</td>
+              <td>First century BCE</td>
+              <td>Wisdom, immortality, righteousness</td>
+            </tr>
+            <tr>
+              <td>1 Maccabees</td>
+              <td>16</td>
+              <td>Second century BCE</td>
+              <td>Jewish revolt, religious freedom</td>
+            </tr>
+            <tr>
+              <td>2 Maccabees</td>
+              <td>15</td>
+              <td>Second century BCE</td>
+              <td>Martyrdom, resurrection, temple purity</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-    <div class="chart-placeholder">
-        <strong>[Chart Placeholder: Apocrypha Inclusion by Denomination]</strong>
-    </div>
-
-    <h2>Resources</h2>
-    <div class="resources">
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Statistical Summary</h2>
+      <div class="summary">
         <ul>
-            <li><a href="https://www.britannica.com/topic/Apocrypha">Britannica - Apocrypha</a></li>
-            <li><a href="https://earlyjewishwritings.com">Early Jewish Writings</a></li>
-            <li><a href="https://www.newadvent.org/cathen/01601a.htm">New Advent Catholic Encyclopedia - Apocrypha</a></li>
+          <li>Total included works vary by tradition.</li>
+          <li>Their combined chapter counts exceed 180.</li>
+          <li>They were originally written in Hebrew, Aramaic, or Greek.</li>
+          <li>They are included in different portions of Catholic, Orthodox, and Anglican biblical traditions.</li>
         </ul>
-    </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="inclusion-heading">
+      <h2 id="inclusion-heading">Apocrypha Inclusion by Tradition</h2>
+      <div class="chart" role="img" aria-label="General comparison of apocryphal inclusion across Christian traditions">
+        <article class="chart-card">
+          <strong>Catholic</strong>
+          <span>Recognizes the Deuterocanonical books.</span>
+        </article>
+
+        <article class="chart-card">
+          <strong>Eastern Orthodox</strong>
+          <span>Recognizes a broader list of Old Testament books.</span>
+        </article>
+
+        <article class="chart-card">
+          <strong>Anglican</strong>
+          <span>Includes or recommends some books for instruction.</span>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="resources-heading">
+      <h2 id="resources-heading">Resources</h2>
+      <ul>
+        <li>
+          <a href="https://www.britannica.com/topic/Apocrypha">
+            Britannica: Apocrypha
+          </a>
+        </li>
+        <li>
+          <a href="https://earlyjewishwritings.com">
+            Early Jewish Writings
+          </a>
+        </li>
+        <li>
+          <a href="https://www.newadvent.org/cathen/01601a.htm">
+            New Advent Catholic Encyclopedia: Apocrypha
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>
+        Historical classifications and biblical lists differ among traditions;
+        consult the edition or church authority you are studying.
+      </p>
+    </footer>
+  </main>
 </body>
 </html>
